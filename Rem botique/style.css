@@ -1,0 +1,269 @@
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: #fffafc;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background-color: white;
+  padding: 1.2rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #b8005c;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.logo span {
+  color: #ff7baa;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #b8005c;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff7baa;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #ffc0cb, #ffe6ec);
+  padding: 2.5rem 2rem;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #b8005c;
+  margin-bottom: 0.8rem;
+}
+
+.hero-text span {
+  color: #ff7baa;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  color: #6a3d57;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background: #b8005c;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ff7baa;
+}
+
+/* Collezione */
+.collection {
+  padding: 50px 20px;
+}
+
+.collection h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #b8005c;
+  margin-bottom: 15px;
+}
+
+.collection .intro {
+  font-size: 1rem;
+  color: #6a3d57;
+  margin-bottom: 30px;
+}
+
+/* Griglia prodotti elegante */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+.item {
+  width: 100%;
+  max-width: 350px;        /* larghezza fissa */
+  text-align: center;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;               /* Spazio tra immagine e testo */
+height: 450px;  /* esempio, regola in base all'immagine e testo */
+}
+
+.item img {
+  width: 100%;         /* La larghezza si adatta al contenitore */
+  height: 300px;       /* Altezza fissa per uniformità */
+  object-fit: cover;   /* Riempie il contenitore senza deformare l'immagine */
+  border-radius: 0;
+  transition: transform 0.3s ease;
+}
+
+.item:hover img {
+  transform: scale(1.05);
+}
+
+.nome {
+  font-weight: 700;
+  color: #b8005c;
+  margin-top: 12px;
+  font-size: 1.1rem;
+}
+
+.descrizione {
+  max-height: 40px;       /* Limita altezza descrizione */
+  overflow: hidden;       /* Nasconde il testo extra */
+  text-overflow: ellipsis;
+}
+
+.prezzo {
+  font-weight: bold;
+  color: #b8005c;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.whatsapp-link {
+  display: inline-block;
+  margin-top: 5px;
+  background: #25D366;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.whatsapp-link:hover {
+  background: #128C7E;
+}
+
+/* Valori */
+.values {
+  background-color: #ffe6ec;
+  padding: 70px 20px;
+}
+
+.values h2 {
+  font-family: 'Playfair Display', serif;
+  color: #b8005c;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.valori-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.valore {
+  max-width: 250px;
+}
+
+.valore i {
+  font-size: 40px;
+  color: #b8005c;
+  margin-bottom: 15px;
+}
+
+.valore h3 {
+  color: #6a3d57;
+  margin-bottom: 10px;
+}
+
+/* Contatti */
+.contact {
+  padding: 60px 20px;
+  background-color: #fffafc;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #b8005c;
+  margin-bottom: 20px;
+}
+
+.contact a {
+  color: #b8005c;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.social a {
+  color: #b8005c;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #ff7baa;
+}
+
+/* Footer */
+footer {
+  background: #f9d3e2;
+  text-align: center;
+  padding: 20px;
+  color: #b8005c;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media screen and (min-width: 600px) {
+  .logo { font-size: 4rem; }
+  .nav-links a { font-size: 1.2rem; }
+  .hero-text h1 { font-size: 2.5rem; }
+  .hero-text p { font-size: 1.1rem; }
+}
+
+@media screen and (min-width: 900px) {
+  .logo { font-size: 5rem; }
+  .nav-links a { font-size: 1.4rem; }
+  .hero-text h1 { font-size: 3rem; }
+  .hero-text p { font-size: 1.2rem; }
+}
+
